@@ -1,0 +1,7 @@
+{
+  "name": "Turf IA Stock",
+  "description": "Solution complète de gestion de stock pour le marché des boissons en Afrique, avec IA et mode hors ligne.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
